@@ -1,0 +1,12 @@
+Property,Value
+Model,LFM2.5-350M
+Parameters,"354,483,968"
+Hidden Size,1024
+Num Layers,16
+Conv Blocks,10
+Attention Blocks,6
+Vocab Size,65536
+Num Attn Heads,16
+Num KV Heads,8
+Context Length,128000
+Layer Types,"['conv', 'conv', 'full_attention', 'conv', 'conv', 'full_attention', 'conv', 'conv', 'full_attention', 'conv', 'full_attention', 'conv', 'full_attention', 'conv', 'full_attention', 'conv']"

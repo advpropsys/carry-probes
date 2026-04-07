@@ -1,0 +1,28 @@
+{
+  "model_id": "LiquidAI/LFM2.5-350M",
+  "hidden_size": 1024,
+  "num_layers": 16,
+  "num_attn_heads": 16,
+  "num_kv_heads": 8,
+  "vocab_size": 65536,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "n_conv_blocks": 10,
+  "n_attn_blocks": 6
+}

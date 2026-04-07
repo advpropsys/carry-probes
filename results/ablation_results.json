@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "carry": 0.9666666666666667,
+    "no_carry": 0.9
+  },
+  "ablate_all_attn": {
+    "carry": 0.0,
+    "no_carry": 0.0
+  },
+  "ablate_all_conv": {
+    "carry": 0.0,
+    "no_carry": 0.0
+  },
+  "ablate_important_attn": {
+    "carry": 0.9666666666666667,
+    "no_carry": 0.9
+  },
+  "sufficiency": {
+    "carry": 0.0,
+    "no_carry": 0.0
+  },
+  "important_layers": [
+    0,
+    9,
+    10,
+    1,
+    6
+  ],
+  "necessity_results": {
+    "carry_acc": [
+      0.9666666666666667,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "no_carry_acc": [
+      0.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "ablation_labels": [
+    "baseline",
+    "L0(con)",
+    "L9(con)",
+    "L10(ful)",
+    "L1(con)",
+    "L6(con)",
+    "all_attn",
+    "all_conv"
+  ],
+  "cumulative_carry": [
+    0.9666666666666667,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cumulative_no_carry": [
+    0.9,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cumulative_labels": [
+    "none",
+    "L0",
+    "L0+L9",
+    "L0+L9+L10",
+    "L0+L9+L10+L1",
+    "L0+L9+L10+L1+L6"
+  ]
+}

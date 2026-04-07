@@ -1,0 +1,6 @@
+Condition,Carry Acc,No-Carry Acc,Carry Delta
+Baseline,96.7%,90.0%,—
+Ablate all attn,0.0%,0.0%,-96.7%
+Ablate all conv,0.0%,0.0%,-96.7%
+Ablate important attn,96.7%,90.0%,+0.0%
+Keep only important (sufficiency),0.0%,0.0%,-96.7%

@@ -1,0 +1,26 @@
+{
+  "2d": {
+    "carry_chain": 0.9666666666666667,
+    "multi_carry": 0,
+    "no_carry": 0.95,
+    "single_carry": 1.0
+  },
+  "3d": {
+    "carry_chain": 0.37777777777777777,
+    "multi_carry": 0.13333333333333333,
+    "no_carry": 0.775,
+    "single_carry": 0.47058823529411764
+  },
+  "4d": {
+    "carry_chain": 0.15789473684210525,
+    "multi_carry": 0.13636363636363635,
+    "no_carry": 0.525,
+    "single_carry": 0.1
+  },
+  "5d": {
+    "carry_chain": 0.23333333333333334,
+    "multi_carry": 0.06666666666666667,
+    "no_carry": 0.45,
+    "single_carry": 0.0
+  }
+}
